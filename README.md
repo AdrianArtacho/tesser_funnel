@@ -10,4 +10,4 @@ sdfvs
 * Save 'pseudocode' in clip names
 * FIX the preset saving system
 * issues when there are several instances
-* 
+* add `[download-sheet]` to funnel
