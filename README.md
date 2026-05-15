@@ -1,10 +1,10 @@
 # Tesser_funnel
 
-sdfvs
+![gui](img/gui.png)
 
 ---
 
-# To-Do
+## To-Do
 
 * Add keyboard displays?
 * Save 'pseudocode' in clip names
